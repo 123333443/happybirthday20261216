@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f2e4d0">
+<title>邓老师的百合花生日小镇</title>
+<link rel="stylesheet" href="card.css?v=12">
+<script defer src="card.js?v=12"></script><script type="module" src="world.js?v=12"></script>
+</head>
+<body>
+<main>
+<header><span>献给邓老师</span><div class="soundtrack"><select id="arrangement" aria-label="选择生日配乐">
+<option value="moon" data-src="music/moon.wav">月光八音盒</option>
+<option value="mist" data-src="music/mist.wav">云雾水晶铃</option>
+<option value="wood" data-src="music/wood.wav">木匣圆舞曲</option>
+<option value="snow" data-src="music/snow.wav">初雪钢琴</option>
+</select><button id="music" type="button" aria-pressed="false">♪ 试听音乐</button><audio id="song" loop preload="none"></audio></div></header>
+<section id="cover">
+<div class="greeting"><h1>邓老师，<br>生日快乐<span>！</span></h1><p>有一封生日来信，<br>里面藏着一座百合花小镇。</p><button id="open" type="button">打开贺卡</button></div>
+<div class="coverArt"><canvas id="portrait" width="560" height="440" role="img" aria-label="酒红色上衣的邓老师捧着封有百合花的信封"></canvas><canvas id="coverPaper" width="560" height="440" aria-hidden="true" hidden></canvas></div>
+</section>
+<section id="story" hidden>
+<div id="stage"><div id="book"><div class="leaf left"></div><div class="leaf right"></div></div>
+<canvas id="film" width="960" height="720" aria-hidden="true" hidden></canvas>
+<canvas id="world" aria-hidden="true" hidden></canvas><canvas id="skyShow" hidden role="img" aria-label="生日快乐，邓老师！金色烟花在合起的书上方绽放"></canvas><div id="pageTurn" aria-hidden="true"></div><div id="renderStatus" role="status" hidden></div><div class="wish" id="wish1" hidden><p>很幸运能成为您的学生，祝邓老师生日快乐，平安喜乐，万事顺意！<span class="signature">——赵思源</span></p></div><div class="wish" id="wish2" hidden><p>祝老师事业蒸蒸日上，在热爱的领域继续发光，灵感常在，学术长青！</p></div></div>
+<div class="controls"><button id="pause" type="button">暂停</button><button id="replay" type="button">重播</button></div>
+<nav id="chapters" aria-label="选择章节"><button data-time="2.4">祝福邮局</button><button data-time="7.5">百合花径</button><button data-time="14.2">蛋糕花园</button><button data-time="21.5">祝愿1</button><button data-time="27.5">祝愿2</button><button data-time="35">生日烟花</button></nav></section></main>
+</body>
+</html>
+
+
+
+
+
+
+
